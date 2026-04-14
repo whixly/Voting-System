@@ -1,0 +1,32 @@
+PHPMYADMIN INSTALLATION AND PACKAGES RASPBERRY PI
+-- Commands Used --
+Get Latest Packages: sudo apt-get update
+
+Install Apache: sudo apt-get install apache2 -y
+Install PHP: sudo apt install libapache2-mod-php
+Change Dir to Public Html: cd /var/www
+Grant ownership to pi user: sudo chown pi: html
+
+Install MySQL: sudo apt install mariadb-server php-mysql -y
+Create User Query: CREATE USER 'admin'@'localhost' IDENTIFIED BY 'password';
+Grant User Permissions: GRANT ALL PRIVILEGES ON . to 'admin'@'localhost' WITH GRANT OPTION;
+
+Install PHPMyAdmin: sudo apt-get install phpmyadmin
+Edit Apache Config: sudo nano /etc/apache2/apache2.conf
+Add PHP Config to Apache: Include /etc/phpmyadmin/apache.conf
+
+Restart ApacheService: sudo /etc/init.d/apache2 restart
+Reboot Raspberry Pi: sudo reboot
+
+-----------------------------------------------------------
+Software & Packages Requirement Printer Module
+m5burner
+uiflow2.0 firmware for m5 atom lite
+
+-----------------------------------------------------------
+Packages Requirement FingerPrintScanner
+flask
+PyFingerprint
+-----------------------------------------------------------
+MAIN SYSTEM SOFTWARE REQUIREMENT
+Laravel 12 + Vite

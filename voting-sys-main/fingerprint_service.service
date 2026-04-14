@@ -1,0 +1,18 @@
+[Unit]
+Description=Voting System Fingerprint Service
+After=network.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/voting-system
+ExecStart=/usr/bin/python3 /home/pi/voting-system/fingerprint_service.py
+Restart=on-failure
+RestartSec=5
+Environment=FINGERPRINT_API_KEY=your-secret-key-here
+Environment=FINGERPRINT_PORT=/dev/ttyUSB0
+Environment=FINGERPRINT_BAUD=57600
+Environment=PORT=5005
+
+[Install]
+WantedBy=multi-user.target

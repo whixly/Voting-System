@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan:*)",
+      "Bash(grep -n 'auth\\(\\)->user\\\\|request->user\\(\\)\\\\|$user = auth' c:/Users/USER/Downloads/voting-system/voting-sys-main/app/Http/Controllers/User/UserDashboardController.php)"
+    ]
+  }
+}
